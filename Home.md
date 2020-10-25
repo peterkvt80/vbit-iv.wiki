@@ -1,4 +1,4 @@
-# Getting started with VBIT-VI
+# Getting started with VBIT-IV
 ## Installation
 These instructions are for Linux machines. Tested with Ubuntu and should also work on a Raspberry Pi.
 
