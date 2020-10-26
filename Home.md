@@ -6,7 +6,7 @@ Download the files and unzip them into a directory.
 cd to that directory.
 Make the program executable
 
-chmod +x vbitvid.py
+chmod +x vbit-iv.py
 
 Double click on the .ttf font files to install the required fonts.
 
@@ -15,7 +15,7 @@ Install vbit2 from my repository. Configure it with a teletext service.
 cd to the directory containing the files and run the system with a command like this.
 The two numbers at the end are the magazine and the page numbers.
 
-$HOME/vbit2/vbit2 --dir $HOME/.teletext-services/Teefax/ | ./vbitvid.py 7 92
+$HOME/vbit2/vbit2 --dir $HOME/.teletext-services/Teefax/ | ./vbit-iv.py 7 92
 ## Future development
 * Add missing features: box, conceal, flash. hold
 * Enter page numbers on the keyboard
