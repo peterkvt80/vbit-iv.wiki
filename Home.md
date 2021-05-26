@@ -48,7 +48,7 @@ sudo cp *.ttf /usr/local/share/fonts
 * West Europe language support
 * Other languages support.
 
-## Note about setting up the repo
+## Note for developers
 Your account will need an ssh public key installed. Then you will be able to do git pull and git push after you have set up your repository like this.
 
 git remote set-url origin git@github.com:peterkvt80/vbit-iv.git
