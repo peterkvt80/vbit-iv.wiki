@@ -10,7 +10,9 @@ Install any services you want and set them to update. Do NOT run vbit or set it 
 
 Install a few extra bits that the code needs.
     pip3 install readchar
+
     cd vbit-iv
+
     sudo cp *.ttf /usr/local/share/fonts
 
 Now you should be able to run the code 
