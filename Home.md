@@ -1,19 +1,21 @@
 # Getting started with VBIT-IV
 ## Installation
-These instructions are for Linux machines. Tested with Ubuntu and should also work on a Raspberry Pi.
+These instructions are for Linux machines. Tested with Ubuntu/Debian and Raspberry Pi OS.
 
-Download the files and unzip them into a directory.
-cd to that directory.
-Make the program executable
+source <(wget -O - https://raw.githubusercontent.com/peterkvt80/vbit2/master/getvbit2)
 
-chmod +x vbit-iv.py
+# Install any services you want and set them to update. Do NOT run vbit or set it to run at boot.
 
-Double click on the .ttf font files to install the required fonts.
+    git clone https://github.com/peterkvt80/vbit-iv.git
 
-Install vbit2 from my repository. Configure it with a teletext service.
-## Run
-You can run it with the script
-./innervision.py
+# now install a few extra bits that the code needs.
+    pip3 install readchar
+    cd vbit-iv
+    sudo cp *.ttf /usr/local/share/fonts
+
+# then you should be able to run the code 
+# assuming that you did the cd vbit-iv already
+    ./innervision.py
 
 If you want to specify the page number then you can run it like this:
 
