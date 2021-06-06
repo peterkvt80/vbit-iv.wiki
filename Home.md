@@ -9,6 +9,7 @@ Install any services you want and set them to update. Do NOT run vbit or set it 
     git clone https://github.com/peterkvt80/vbit-iv.git
 
 Install a few extra bits that the code needs.
+
     pip3 install readchar
 
     cd vbit-iv
@@ -17,6 +18,7 @@ Install a few extra bits that the code needs.
 
 Now you should be able to run the code 
 assuming that you did the cd vbit-iv already
+
     ./innervision.py
 
 If you want to specify the page number then you can run it like this:
