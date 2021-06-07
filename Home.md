@@ -8,7 +8,7 @@ Install any services you want and set them to update. Do NOT run vbit or set it 
 
     git clone https://github.com/peterkvt80/vbit-iv.git
 
-Install a few extra bits that the code needs.
+Raspberry Pi OS already has python3 installed, for other systems you'll have to install it yourself. Then install a few extra bits that the code needs.
 
     pip3 install readchar
 
