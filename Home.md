@@ -4,16 +4,15 @@ These instructions are for Linux machines. Tested with Ubuntu/Debian and Raspber
 
 source <(wget -O - https://raw.githubusercontent.com/peterkvt80/vbit2/master/getvbit2)
 
-Install any services you want and set them to update. Do NOT run vbit or set it to run at boot.
+Install any teletext services that you want and set them to update. Do NOT run vbit or set it to run at boot.
 
     git clone https://github.com/peterkvt80/vbit-iv.git
 
 Raspberry Pi OS already has python3 installed, for other systems you'll have to install it yourself. Then install a few extra bits that the code needs.
 
+    pip3 install screeninfo
     pip3 install readchar
-
     cd vbit-iv
-
     sudo cp *.ttf /usr/local/share/fonts
 
 Now you should be able to run the code 
@@ -41,9 +40,10 @@ Run the remote like this:
 ## Problems
 Your Python3 installation may need some libraries. Use pip3 to add them.
 
+pip3 install screeninfo
 pip3 install readchar
 
-On Debian install the froms from your vbit-iv folder:
+On Debian or Raspberry Pi OS install the fonts from your vbit-iv folder:
 
 sudo cp *.ttf /usr/local/share/fonts
 
