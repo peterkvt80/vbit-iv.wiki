@@ -12,6 +12,7 @@ Raspberry Pi OS already has python3 installed, for other systems you'll have to 
 
     pip3 install screeninfo
     pip3 install readchar
+    pip3 install zmq
     cd vbit-iv
     sudo cp *.ttf /usr/local/share/fonts
 
@@ -60,4 +61,7 @@ Flirc is an infra-red remote control receiver that can be configured to work wit
 Your account will need an ssh public key installed. Then you will be able to do git pull and git push after you have set up your repository like this.
 
 git remote set-url origin git@github.com:peterkvt80/vbit-iv.git
+
+## LAUNCHERS
+It is possible to add desktop icons to launch services or run services that are not on a repository. See the readme.txt in the launchers folder.
 
