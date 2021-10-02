@@ -49,11 +49,18 @@ On Debian or Raspberry Pi OS install the fonts from your vbit-iv folder:
     sudo cp *.ttf /usr/local/share/fonts
 
 ## FLIRC
-Flirc is an infra-red remote control receiver that can be configured to work with vbit-iv.
+Flirc is an infra-red remote control receiver that can be configured to work with vbit-iv. It works by pretending to be a keyboard. It then lets you map remote control buttons to key presses. For example, pressing the Program Up button could issue an 'f' on the keyboard. vbit-iv and Muttlee use numbers 0,1,2,3,4,5,6,7,8,9,h=hold,r=reveal,u=red,i=green,o=yellow,p=cyan,f=next page,b=previous page.
+* Install the FLIRC GUI app.
+* Plug in the FLIRC USB receiver and have a TV remote with the appropriate teletext buttons.
+* Run the FLIRC GUI app
+* Select Controllers->Full keyboard.
+* Click a key to start recording.
+* The prompt will tell you to press the corresponding remote control button.
+* repeat for all the buttons that you want 
+Once programmed, the FLIRC USB can be moved to any PC or Raspberry Pi running vbit-iv or browsing to a Muttlee (Xenoxxx.com) page.
 
 ## Future development
-* Add missing features: box, conceal, flash. hold
-* Enter page numbers on the keyboard
+* Add missing features: box.
 * West Europe language support
 * Other languages support.
 
