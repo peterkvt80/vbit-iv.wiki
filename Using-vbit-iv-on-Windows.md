@@ -34,5 +34,5 @@ Your command will be a bit different but this is a breakdown of what is going on
 * `-- dir` says that we are going to use teletext pages from a directory
 * `..\teefax` is the relative path to my pages directory.
 * `|` pipe means that we are forwarding the teletext stream to another process 
-* `.vbit-iv.py` is the python process that accepts the teletext stream.
+* `.\vbit-iv.py` is the python process that accepts the teletext stream.
 * `1 0` is the default magazine and page that the system starts on. (page 100)
