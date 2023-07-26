@@ -48,6 +48,8 @@ On Debian or Raspberry Pi OS install the fonts from your vbit-iv folder:
 
     sudo cp *.ttf /usr/local/share/fonts
 
+If you update vbit2 and it stops working, this is because the config file changed in July 2023. Update to the latest vbitconfig.py and it should all start working again.
+
 ## FLIRC
 Flirc is an infra-red remote control receiver that can be configured to work with vbit-iv. It works by pretending to be a keyboard. It then lets you map remote control buttons to key presses. For example, pressing the Program Up button could issue an 'f' on the keyboard. vbit-iv and Muttlee use numbers 0,1,2,3,4,5,6,7,8,9,h=hold,r=reveal,u=red,i=green,o=yellow,p=cyan,f=next page,b=previous page, d=random page.
 * Install the FLIRC GUI app.
