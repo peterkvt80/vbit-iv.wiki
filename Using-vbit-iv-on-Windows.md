@@ -24,9 +24,11 @@ should show Python 3.10.0
 * Use TortoiseSVN to checkout Teefax from [http://teastop.plus.com/svn/teletext/](http://teastop.plus.com/svn/teletext/) into your folder. I put mine in `e:\dev\teefax`.
 * cd to your vbit-iv folder and copy `vbit2.exe` into there. You can get this from https://github.com/peterkvt80/vbit2/releases
 * Install the teletext2.ttf and teletext4.ttf fonts that come with vbit-iv.
-* Run the system with a command like this:
+* Run the system with a command in CMD like this:
 
 `.\vbit2.exe –– dir ..\teefax | .\vbit-iv.py 1 0 `
+or like this
+`vbit2.exe --dir ..\xenofax | C:\Users\tamar\AppData\Local\Programs\Python\Python314\python.exe vbit-iv.py 1 0`
 
 Your command will be a bit different but this is a breakdown of what is going on:
 
